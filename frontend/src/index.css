@@ -1,0 +1,320 @@
+/* Global Reset */
+html {
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: #000 !important;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  padding: 0;
+}
+
+#root {
+  padding: 0;
+}
+
+
+/* Hide residual template components */
+.ekit-scroll-down,
+.mouse-icon,
+.scroll-indicator,
+.ekit-mouse-scroll {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+.elementor-section-wrap>.elementor-element {
+  margin-bottom: 0 !important;
+}
+
+/* Forcefully remove section gaps */
+.portfolio-industries {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.cta-section {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.e-con,
+.e-con-inner {
+  margin-bottom: 0 !important;
+  margin-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Mobile Menu Styles */
+.mobile-menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.98);
+  z-index: 10000;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  overflow-y: auto;
+  padding: 80px 20px;
+}
+
+/* Page edge gutters */
+.elementor,
+.e-con-inner,
+.responsive-padding,
+.elementor-section {
+  padding-left: 60px !important;
+  padding-right: 60px !important;
+}
+
+@media (max-width: 1024px) {
+  .elementor,
+  .e-con-inner,
+  .responsive-padding,
+  .elementor-section {
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+  }
+}
+
+.mobile-menu-link {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 8px 0;
+  display: block;
+}
+
+.mobile-submenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 5px 0 15px 0;
+}
+
+.mobile-submenu-link {
+  font-size: 14px;
+  color: #888;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Desktop Dropdown Styles */
+.nav-item-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #111;
+  border: 1px solid #222;
+  border-radius: 8px;
+  min-width: 220px;
+  padding: 15px 0;
+  display: none;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.3s ease;
+}
+
+.nav-item-dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-link {
+  display: block;
+  padding: 10px 20px;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 13px;
+  transition: all 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.dropdown-link:hover {
+  background-color: #1a1a1a;
+  color: #00d084;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+  .elementor,
+  .e-con-inner,
+  .responsive-padding,
+  .elementor-section {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .responsive-padding {
+    padding-top: 20px !important;
+    padding-bottom: 20px !important;
+  }
+
+  /* Remove excessive gaps between sections on mobile */
+  section,
+  .e-con,
+  .e-con-inner,
+  div[style*="padding: 100px"],
+  div[style*="padding: 80px"] {
+    padding-top: 25px !important;
+    padding-bottom: 25px !important;
+  }
+
+  .responsive-title {
+    font-size: 28px !important;
+    line-height: 1.2 !important;
+  }
+
+  .responsive-subtitle {
+    font-size: 15px !important;
+    text-align: center !important;
+  }
+
+  /* Force 1 column for cards on mobile */
+  .responsive-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 25px !important;
+  }
+
+  .responsive-flex {
+    flex-direction: column !important;
+    gap: 30px !important;
+    align-items: center !important;
+  }
+
+  body {
+    padding: 0 !important;
+  }
+
+  .responsive-hero-item {
+    padding: 80px 20px 0 20px !important;
+    text-align: center !important;
+  }
+
+  .responsive-logo {
+    font-size: 20px !important;
+  }
+
+  .mobile-card-title {
+    font-size: 22px !important;
+  }
+
+  .footer-grid {
+    gap: 20px !important;
+  }
+
+  .footer-column {
+    flex: 1 1 100% !important;
+    text-align: center !important;
+    margin-bottom: 20px !important;
+  }
+
+  .footer-text {
+    margin-top: 10px !important;
+    font-size: 14px !important;
+  }
+
+  .footer-heading {
+    margin-bottom: 15px !important;
+    font-size: 16px !important;
+  }
+
+  .footer-copyright {
+    margin-top: 30px !important;
+    padding-top: 20px !important;
+  }
+
+  .mobile-card-text {
+    font-size: 14px !important;
+  }
+
+  .mobile-hide {
+    display: none !important;
+  }
+
+  .mobile-show {
+    display: block !important;
+  }
+
+  .hero-main-title {
+    font-size: 32px !important;
+    line-height: 1.1 !important;
+  }
+
+  .responsive-btn {
+    padding: 12px 25px !important;
+    font-size: 13px !important;
+  }
+
+  /* Shrink large card padding on mobile */
+  div[style*="borderRadius: 40px"],
+  div[style*="borderRadius: 30px"],
+  div[style*="borderRadius: 25px"] {
+    padding: 30px 20px !important;
+  }
+
+  /* Ensure text aligns nicely on mobile */
+  .responsive-padding h2,
+  .responsive-padding h3,
+  .responsive-padding p {
+    text-align: center !important;
+  }
+
+  /* Exception for left-aligned groups if needed, but centering is safer for mobile */
+  .responsive-flex {
+    text-align: center !important;
+  }
+}
+
+.desktop-nav {
+  display: flex;
+}
+
+@media (max-width: 1024px) {
+  .desktop-nav {
+    display: none;
+  }
+}
